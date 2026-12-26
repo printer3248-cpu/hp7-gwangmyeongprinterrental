@@ -1,0 +1,33 @@
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://gwangmyeongprinterrental.hp7.co.kr/sitemap.xml
+
+#DaumWebMasterTool:36e18b6176864b14f7c6f76e2d0e87ecbfa04c7d0beec914f87a14a8c5b2b5db:dh67FadfobRs5bb1vxGG+A==
